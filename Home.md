@@ -2,7 +2,7 @@ The .NET MAUI `ContentView` allows one to build custom controls and customize th
 
 https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/contentview?view=net-maui-8.0#customize-appearance-with-a-controltemplate
 
-To demonstrate, one can create a new `MauiControl` that can change it's appearance from `Label`, `Button` to `Entry`. If we declare the `Appearance` as a `BindableProperty` with can bind `Content.ControlTemplate` to it and through a `IValueConverter` lookup the matching `ControlTemplate` from the `ResourceDictionary`.
+To demonstrate, one can create a new `MauiControl` that can change it's appearance to either `Label`, `Button`, `Entry` or `Editor`. `Appearance` is `BindableProperty`. `Content.ControlTemplate` is bound to `Appearance` with a  `IValueConverter` that maps the `Appearance` to a corresponding `ControlTemplate` from the `ResourceDictionary`.
 
 Here are the mappings:
 
