@@ -16,3 +16,8 @@ Here are the mappings:
 
  - `<Entry/>` is equivalent to:
    - `<local:MauiControl Appearance="entry" />`
+   - `<local:MauiControl Style="{StaticResource MauiControlEntry}" />`
+
+ - `<Editor/>` is equivalent to:
+   - `<local:MauiControl Appearance="editor" />`
+   - `<local:MauiControl Style="{StaticResource MauiControlEditor}" />`
